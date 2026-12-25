@@ -29,12 +29,6 @@ jobs:
       run: |
         sudo apt-get update && sudo apt-get install -y imagemagick
         bundle exec jekyll build
-    - name: Save preview for pull requests
-      if: github.event_name == 'pull_request'
-      uses: actions/upload-artifact@v4
-      with:
-        name: site-preview
-        path: _site
     - name: Deploy 🚀
       if: github.event_name != 'pull_request'
       uses: JamesIves/github-pages-deploy-action@v4
