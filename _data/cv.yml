@@ -1,194 +1,172 @@
 - title: General Information
   type: map
   contents:
-   - name: Full Name
-     value: Khang Vi Ly
-   - name: Languages
-     value: English (fluent), Vietnamese (native), Chinese (basic), Japanese (basic), French (basic)
+    - name: Full Name
+      value: Khang Vi Ly
+    - name: Email
+      value: <a href="mailto:khang.ly@ucalgary.ca">khang.ly@ucalgary.ca</a>
+    - name: LinkedIn
+      value: <a href="https://www.linkedin.com/in/khang-ly123">linkedin.com/in/khang-ly123</a>
+    - name: GitHub
+      value: <a href="https://github.com/lvkhang123">github.com/lvkhang123</a>
+    - name: Languages
+      value: English, Vietnamese
 
-- title: Academic Interests
-  type: nested_list
+- title: Research Interests
+  type: list
   contents:
-    - title: Complex systems 
-      items: 
-         - Studies of complex systems such as the human brain
-    - title: Nonlinear dynamical systems
-      items:
-         - Chaos theory 
-    - title: Neuroscience
-      items: 
-         - Criticality in the brain
-         - Brain dynamics
-         - Neuroimaging
+    - Computational neuroscience
+    - Criticality in brain dynamics
+    - Neuronal avalanches
+    - Nonlinear dynamics and chaos
+    - Statistical physics of complex systems
+    - Neuroimaging data analysis (fMRI, EEG)
 
 - title: Education
   type: time_table
   contents:
-    - title: Master of Science, Physics
-      institution: Department of Physics and Astronomy, University of Calgary, Calgary, Alberta, Canada
-      year: Sept 2026 - Present
+    - title: Master of Science, Physics (Specialization in Computational Neuroscience)
+      institution: University of Calgary, Calgary, Alberta, Canada
+      year: Sep 2026 - Present
       description:
-        - Specialization in computational neuroscience
-        - Supervised by Dr. Jörn Davidsen, Complexity Science Group
-    - title: Bachelor of Science, Physics and Psychology minor
-      institution: Department of Physics and Astronomy, George Mason University, Fairfax, Virginia, United States
+        - "Supervisor: Dr. Joern Davidsen, Complexity Science Group, Department of Physics and Astronomy"
+        - "Expected completion: May 2028"
+        - "Coursework: Statistical Physics (PHYS 611), Advanced Data Analysis (PHYS 605)"
+    - title: Bachelor of Science, Physics (Minor in Psychology)
+      institution: George Mason University, Fairfax, Virginia, USA
       year: Aug 2021 - May 2025
       description:
-        - "GPA: 3.31/4.0"
-        - title: Relevant coursework
-          contents:
-            - Analytical Methods of Physics 
-            - Classical Mechanics
-            - Thermal Physics
-            - Computational Methods in Physics 
-            - Multivariable Calculus
-            - Cognitive Psychology
-            - Introduction to MRI
-    - title: Oxford Study Abroad Program (OSAP)
-      institution: Oxford University, Oxford, England
-      year: Jan 2023 - Apr 2023 
+        - "Research supervisor: Dr. Paul So, Department of Physics and Astronomy"
+        - "Coursework: Analytical Methods of Physics, Thermal Physics, Introductory and Intermediate Computational Methods in Physics, Multivariable Calculus, Differential Equations, Linear Algebra, Cognitive Psychology, Introduction to MRI, Biopsychology"
+    - title: Study Abroad, Mathematics and Psychology
+      institution: Trinity College, University of Oxford, England (Oxford Study Abroad Programme)
+      year: Jan 2023 - Apr 2023
       description:
-        - Hilary Term, 2023
-        - "GPA: 3.73/4.0"
-        - Semester-long study abroad program, studied mathematics and psychology.
-        - title: Relevant coursework
-          contents:
-            - Differential Equations
-            - Linear Algebra
+        - "Hilary Term 2023: differential equations, linear algebra and developmental psychology"
 
 - title: Research Experience
   type: time_table
   contents:
-    - title: MSc Research
-      institution: Complexity Science Group, Department of Physics and Astronomy, University of Calgary, Calgary, Alberta, Canada
-      year: Sept 2026 - Present
+    - title: Graduate Researcher (MSc), Complexity Science Group
+      institution: Department of Physics and Astronomy, University of Calgary, Calgary, Alberta
+      year: Sep 2026 - Present
       description:
-      - Supervised by Dr. Jörn Davidsen
-      - Study the critical brain hypothesis by analyzing neuronal avalanches in human fMRI data, comparing rest and task.
+        - "Supervisor: Dr. Joern Davidsen"
+        - Test the critical brain hypothesis by searching for signatures of criticality in Human Connectome Project (HCP) Young Adult fMRI with neuronal avalanche analysis
+    - title: Undergraduate Research Assistant, Nonlinear Dynamics
+      institution: Department of Physics and Astronomy, George Mason University, Fairfax, Virginia
+      year: Nov 2023 - Jul 2025
+      description:
+        - "Supervisors: Dr. Paul So and Dr. Ernest Barreto"
+        - Modelled spiking neuron activity with the Rulkov map in Python, using bifurcation diagrams and basins of attraction
+        - Characterized the map's chaotic behaviour by analysing the fractal structure of its basins of attraction across parameter values, computationally and mathematically
+        - 'Code: <a href="https://github.com/lvkhang123/rulkov-map-dynamics">rulkov-map-dynamics on GitHub</a>'
+    - title: Undergraduate Research Assistant, fMRI and TMS
+      institution: Department of Psychology, George Mason University, Fairfax, Virginia
+      year: Jan 2025 - May 2025
+      description:
+        - "Supervisor: Dr. James Thompson"
+        - Analyzed fMRI and TMS data in MATLAB to study the functional connectivity of brain dynamics
+        - Presented research progress at weekly meetings of a lab group of seven graduate students
+    - title: Undergraduate Research Assistant, EEG
+      institution: Department of Psychology, George Mason University, Fairfax, Virginia
+      year: Jan 2024 - Apr 2025
+      description:
+        - "Supervisor: Dr. Lindsay Shaffer"
+        - Recruited and scheduled 25 participants and collected EEG data for experiments on the reward positivity
+        - Helped set up the experiments, programmed parts of them in PsychoPy, and provided technical troubleshooting
+        - Assisted graduate students with EEG data analysis
 
-    - title: Undergraduate Research Assistant
-      institution: Department of Physics and Astronomy, George Mason University, Fairfax, Virginia, United States.
-      year: From Nov 2023
-      description:
-      - Supervised by Dr. Paul So and Dr. Ernest Barreto. 
-      - Perform computational modeling of spiking neuron activity of Rulkov map with tools such as linear maps, bifurcation diagrams, and basins of attraction using Python. 
-      - Determine the fractal behavior of Rulkov map's basin of attraction through computational and mathematical analysis. 
-
-    - title: Graduate Research Assistant 
-      institution: Arch Laboratory, Department of Psychology, George Mason University, Fairfax, Virginia, United States.
-      year: From Jan 2025
-      description:
-      - Supervised by Dr. James Thompson
-      - Analyze fMRI and TMS data to study the functional connectivity of brain dynamics. 
-
-    - title: Undergraduate Research Assistant
-      institution: Arch Laboratory, Department of Psychology, George Mason University, Fairfax, Virginia, United States.
-      year: Jan 2024 - Apr 2024
-      description:
-        - Work under PhD candidate Lindsay Shaffer in the Cognitive and Behavioral Neuroscience, with research on reward positivity.
-        - Assist setting up electroencephalography (EEG) experiments by recruiting and scheduling participants, collecting data, and assist graduate students researchers with data analysis. 
-        - Participate in the design, administration, and maintenance of psychophysical EEG experiments by programming aspects of the experiment and providing technical troubleshooting. 
-- title: Technical Projects
+- title: Teaching and Outreach
   type: time_table
   contents:
-    - title: Rulkov Map neurons
-      year: From Nov. 2023
+    - title: Graduate Teaching Assistant
+      institution: Department of Physics and Astronomy, University of Calgary
+      year: Sep 2026 - Present
       description:
-      - Analyze the spiking and bursting behavior of neurons. 
-      - Examine the chaos and fractality of the linear map under different parameters.
+        - "Winter 2027 (upcoming): grading for Computational Physics I (PHYS 381)"
+        - "Fall 2026, Classical Mechanics (PHYS 211/221): held office hours for 2–3 students on average, helping them work through homework problems and review for quizzes and exams"
+        - "Fall 2026, Electricity and Magnetism (PHYS 323): assisted a total of 11 students in laboratory sessions"
+    - title: Undergraduate Learning Assistant, University Physics I (PHYS 160)
+      institution: Department of Physics and Astronomy, George Mason University
+      year: Spring 2025
+      description:
+        - Guided students through physics problems in an active-learning classroom of 40
+        - Explained kinematics, energy and forces to 2–3 students in weekly office hours and by email
+    - title: Undergraduate Learning Assistant, University Physics II (PHYS 260)
+      institution: Department of Physics and Astronomy, George Mason University
+      year: Fall 2023
+      description:
+        - Explained electricity and magnetism homework problems to 3–4 students in weekly office hours and by email
+        - Presented a poster on cognitive mental models in physics teaching
+    - title: Outreach Member, MEGL Outreach Program
+      institution: Mason Experimental Geometry Lab (MEGL), Department of Mathematical Sciences, George Mason University
+      year: Feb 2024 - May 2025
+      description:
+        - Led 1–2 hands-on mathematics activities each week for K–12 students, reaching about 200 students in Fall 2024
+        - Updated the activity slides in LaTeX and shared progress at weekly program meetings
 
-- title: Research Skills
+- title: Poster Presentation
+  type: list
+  contents:
+    - "Ly, K. V. (2023). <em>Cognitive mental model: Solutions to future physics teaching.</em> Learning Assistant Poster Session, George Mason University, Fairfax, Virginia, USA."
+
+- title: Scholarships and Awards
   type: time_table
   contents:
-    - title: Programming / Data analysis
+    - title: Undergraduate Scholarship (USD $2,000)
+      institution: George Mason University
+      year: Fall 2023
+    - title: Mason Excellence Scholarship (USD $19,000 total)
+      institution: George Mason University
+      year: 2021 - 2024
       description:
-      - Python - Primary programming tools to perform computational modelling of Rulkov map.
-      - MATLAB - Filter data and perform data analysis using fMRI and TMS raw data. 
-    - title: Documentation
-      description:
-      - LaTeX - Experience writing research papers, taking notes, doing homework and creating presentation slides.  
-    - title: Others
-      description:
-      - OriginPro - Plotting software for modeling of Rulkov map. 
+        - Renewed annually for three consecutive years
 
-- title: Presentation
+- title: Skills
+  type: map
+  contents:
+    - name: Programming
+      value: Python (NumPy, Spyder), MATLAB (EEGLAB; filtering, independent component analysis), OriginPro
+    - name: Methods
+      value: Neuronal avalanche analysis, maximum entropy models, nonlinear dynamics (bifurcation diagrams, basins of attraction), Monte Carlo and resampling methods
+    - name: Neuroimaging
+      value: fMRI (Human Connectome Project data), TMS data, EEG recording (BrainVision Recorder), experiment programming (PsychoPy)
+    - name: Documentation
+      value: LaTeX, Microsoft Word, Excel and PowerPoint
+
+- title: Community Service
   type: time_table
   contents:
-    - title: Mason Experimental Geometry Laboratory Poster Session
-      institution: George Mason University
-      year: May 2nd, 2025
-      description: 
-      - Mason Experimental Geometry Lab Spring 2025 Outreach Team Poster
+    - title: Vietnamese Language Coach
+      institution: International Student Services, University of Calgary, Calgary, Alberta
+      year: Oct 2026 - Present
+      description:
+        - Host a monthly Vietnamese conversation session where participants practise speaking Vietnamese
+    - title: Volunteer
+      institution: Edmonton Buddhist Research Institute, Edmonton, Alberta
+      year: Jul 2025 - Apr 2026
+      description:
+        - Prepared meals for more than 100 community members at weekly Sunday services
+        - Checked in 300–600 attendees as part of the registration team at seasonal retreats
+        - Helped with cooking, cleaning and live-streaming of services
 
-    - title: Learning Assistant Poster Session
-      institution: George Mason University
-      year: December 5th, 2023
-      description: 
-      - Cognitive mental model -  Solutions to future physics teaching 
-
-- title: Honors and Awards
+- title: Other Work Experience
   type: time_table
   contents:
-      
-    - title: Mason Excellence Scholarship ($19,000)
-      institution: George Mason University
-      year: Aug. 2021 - May 2024
+    - title: Crew Member (seasonal)
+      institution: Trader Joe's, Larchmont, New York, USA
+      year: Jun 2026 - Aug 2026
       description:
-      - Awarded annually for three consecutive years for maintaining excellent academic standing and scholastic achievement. 
-
-    - title: Virginia Commonwealth Award ($7,100)
-      institution: George Mason University
-      year: Aug. 2024 - May 2025
+        - Provided customer service and supported daily store operations in a high-volume retail environment
+    - title: Student Office Assistant
+      institution: Global Education Office, George Mason University, Fairfax, Virginia
+      year: Jan 2025 - Jun 2025
       description:
-      - An award for a domiciliary resident of Virginia maintaining excellent academic standing and scholastic achievement. 
+        - Supported daily administrative operations for study abroad programs, including registrations, front-desk service and office procedures
 
-    - title: Undergraduate Scholarship Fall ($2,000)
-      institution: George Mason University 
-      year: Aug. 2023 - Dec. 2023
-      description: 
-      - Scholarship for undergraduate students in the Fall Semester of 2023 - 2024 school year. 
-
-- title: Teaching Experience 
-  type: time_table 
-  contents: 
-  - title: Graduate Teaching Assistant
-    institution: Department of Physics and Astronomy, University of Calgary, Calgary, Alberta, Canada
-    year: Sept. 2026 - Dec. 2026
-    description:
-      - "PHYS 211/221, Classical Mechanics: office hours and review of homework, quizzes and exams."
-      - "PHYS 323, Electricity and Magnetism: labs."
-
-  - title: Undergraduate Learning Assistant
-    institution: Department of Physics and Astronomy, George Mason University, Fairfax, Virginia, United States.
-    year: Jan. 2025 - May. 2025
-    description:
-      - Attended classes and guided students solving physics problems in an active learning classroom environment. 
-      - Assisted students with physics homework in office hours. 
-
-  - title: Undergraduate Learning Assistant 
-    institution:  Department of Physics and Astronomy, George Mason University, Fairfax, Virginia, United States.
-    year: Aug. 2023 - Dec. 2023
-    description:
-      - Provided constructive explanations to solve "Electricity and Magnetism" homework problems to 3 or 4 students during weekly office hours and through email correspondence.
-      - Presented in a poster session to share ideas on how to implement cognitive mental models in teaching physics.  
-
-- title: Professional Services
+- title: Professional Membership
   type: time_table
-  contents: 
-  - title: Outreach Intern
-    institution: Mason Experimental Geometry Lab (MEGL), George Mason University, Fairfax, Virginia, United States
-    year: Feb. 2024 - May 2025
-    description: 
-      - Led 1-2 mathematics activities weekly to 20-50 K-12 students.
-      - Attended weekly meetings to share updates about the program.
-      - Used LaTeX to update the slides used for the activity. 
-
-- title: Professional Affiliations
-  type: time_table
-  contents: 
-  - title: American Physical Society (APS)
-    year: Jun. 2024 - Present
-  - title: GMU Physics and Astronomy Society 
-    year: Joined Aug. 2023 
-  - title: GMU Mathematics Society 
-    year: Joined Jan. 2025
+  contents:
+    - title: American Physical Society (APS)
+      year: Jun 2024 - May 2025

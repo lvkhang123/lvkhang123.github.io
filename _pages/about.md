@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: MSc student in Physics, <a href='https://www.ucalgary.ca/'>University of Calgary</a>
+subtitle: MSc student in Physics, <a href='https://www.ucalgary.ca/'>University of Calgary</a><br><a href='https://www.linkedin.com/in/khang-ly123'><i class='fab fa-linkedin'></i> LinkedIn</a> &nbsp;&middot;&nbsp; <a href='https://github.com/lvkhang123'><i class='fab fa-github'></i> GitHub</a>
 
 profile:
   align: right
@@ -17,14 +17,14 @@ social: true  # includes social icons at the bottom of the page
 
 Hello, my name is Khang Ly.
 
-I am an MSc student in Physics at the University of Calgary, specializing in computational neuroscience. I work with [Dr. Jörn Davidsen](https://ucalgary.ca/davidsen) in the Complexity Science Group.
+I study how the brain operates near a critical point between inactive and chaotic activity, and how that state might be controlled.
 
-My research is on the critical brain hypothesis: the idea that the brain operates near a tipping point between quiet and chaotic activity. I look for signs of this in human fMRI data, comparing the brain at rest and during tasks.
+I am an MSc student in Physics at the University of Calgary, specializing in computational neuroscience. I work with [Dr. Joern Davidsen](https://ucalgary.ca/davidsen) in the Complexity Science Group. I test the critical brain hypothesis by looking for signatures of criticality in fMRI data from the Human Connectome Project, using neuronal avalanche analysis.
 
-I earned my Bachelor of Science in Physics, with a minor in Psychology, from George Mason University. There I modeled spiking and bursting neurons with the Rulkov map, and worked with fMRI and TMS data to study functional connectivity in the brain. You can read more on the [projects page]({{ '/projects/' | relative_url }}).
+I earned my Bachelor of Science in Physics, with a minor in Psychology, from George Mason University. For my undergraduate research, I modelled spiking and bursting neurons with the Rulkov map and studied its chaotic behaviour. I also worked with brain data: fMRI and TMS for functional connectivity, and EEG for reward positivity. You can read more on the [projects page]({{ '/projects/' | relative_url }}) and in my [CV]({{ '/cv/' | relative_url }}).
 
-I also enjoy teaching and outreach. As an outreach intern with the [Mason Experimental Geometry Lab](https://megl.science.gmu.edu/outreach/), I introduced K-12 students to mathematics through hands-on activities.
+Teaching is also part of the academic work I want to keep doing. I have been a graduate teaching assistant for mechanics and for electricity and magnetism, a learning assistant for University Physics I and II, and an outreach member with the [Mason Experimental Geometry Lab](https://megl.science.gmu.edu/outreach/), leading hands-on math activities for K–12 students.
 
-In my free time, I enjoy reading, listening to music, and playing badminton.
+Outside research, I enjoy reading nonfiction and classical fiction, and playing and watching badminton and soccer.
 
-**Research interests:** complex systems, nonequilibrium physics, nonlinear dynamical systems, neuroscience
+I am interested in connecting with people working on neural criticality, nonlinear dynamics, statistical physics and computational approaches to brain function.
